@@ -1,16 +1,12 @@
 # AGENTS.md
 
-This repository is Luiz Paes' personal GitHub profile repo.
+Personal GitHub profile repository for **Luiz Paes**.
 
-Keep the profile README aligned with the homepage at `https://luizpaes.dev/`.
+Keep `README.md` and `assets/profile-terminal.svg` aligned with the homepage at `https://www.luizpaes.dev/` (Terminal Monolith aesthetic, minimalist work-first structure, no tech badge walls).
 
-Homepage links to preserve:
-- GitHub: `https://github.com/Lfmpaes`
+## Links to preserve
+- Website: `https://www.luizpaes.dev`
 - LinkedIn: `https://linkedin.com/in/Lfmpaes`
 - Email: `mailto:hello@luizpaes.dev`
-- X: `https://x.com/Lfmpaes`
-- Instagram: `https://instagram.com/Lfmpaes`
-
-Notes:
-- Keep edits brief and consistent with the existing profile style.
-- Prefer updating `README.md` only when changing public profile content.
+- KLyric: `https://klyric.luizpaes.dev` (`https://github.com/Lfmpaes/klyric`)
+- HomeStock: `https://homestock.luizpaes.dev` (`https://github.com/Lfmpaes/homestock`)
