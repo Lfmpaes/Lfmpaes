@@ -2,7 +2,7 @@
 
 This repository is Luiz Paes' personal GitHub profile repo.
 
-Keep the profile README aligned with the homepage at `https://www.lfmpaes.com.br/`.
+Keep the profile README aligned with the homepage at `https://luizpaes.dev/`.
 
 Homepage links to preserve:
 - GitHub: `https://github.com/Lfmpaes`
